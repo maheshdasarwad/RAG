@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-community 
+pypdf
+pymupdf
+
+# embedding and vectorDB
+sentence-transformers
+faiss-cpu
+chromadb
+
+
+# LLM integration
+langchain-groq
+python-dotenv
